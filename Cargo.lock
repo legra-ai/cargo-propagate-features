@@ -1327,9 +1327,9 @@ dependencies = [
 
 [[package]]
 name = "mio"
-version = "1.2.5"
+version = "1.2.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a"
+checksum = "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b"
 dependencies = [
  "libc",
  "wasi",
@@ -1487,9 +1487,9 @@ checksum = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
 
 [[package]]
 name = "rhusky"
-version = "2.0.15"
+version = "2.0.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b791827ec4adc2bcc43c2a45bdbaa5a8bc1319806f1c7f52ea89810c46d9cf21"
+checksum = "ee645a272d921aecc7795ac5522ceab65badc50b64da83f11f8cb3b2f5ab1fa8"
 dependencies = [
  "async-fs-io",
  "tokio",
