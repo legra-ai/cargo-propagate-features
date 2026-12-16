@@ -127,7 +127,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-propagate-features"
-version = "1.0.51"
+version = "1.0.52"
 dependencies = [
  "anyhow",
  "async-fs-io",
