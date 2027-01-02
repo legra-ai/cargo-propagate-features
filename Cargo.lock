@@ -110,9 +110,9 @@ dependencies = [
 
 [[package]]
 name = "cargo-plugin-utils"
-version = "0.0.66"
+version = "0.0.67"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2abb8d1727046d0757f5b560f7f6266cac12c36cf9ae1a8861dbf88bba659010"
+checksum = "c379473d635b684138f93916ab0fcbd61c2087ec28c4a8fe7b6aba223e6fca87"
 dependencies = [
  "anyhow",
  "cargo_metadata",
